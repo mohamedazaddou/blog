@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-label="Calendrier des échéances post-quantiques de 2026 à 2035">
+  <rect width="900" height="440" fill="#08090b"/>
+  <text x="40" y="42" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Le calendrier qui se durcit</text>
+  <text x="40" y="68" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Dépréciation et interdiction des algorithmes à clé publique vulnérables au quantique.</text>
+
+  <line x1="60" y1="230" x2="840" y2="230" stroke="#1d2127" stroke-width="3"/>
+
+  <circle cx="100" cy="230" r="7" fill="#6ef2bd"/>
+  <text x="100" y="205" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2026</text>
+  <text x="100" y="262" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">27 oct. : NIST IR 8547</text>
+  <text x="100" y="280" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">2 déc. : alerte NSA</text>
+
+  <circle cx="250" cy="230" r="7" fill="#6ef2bd"/>
+  <text x="250" y="205" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2027</text>
+  <text x="250" y="262" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">15 mars : Chrome</text>
+  <text x="250" y="280" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">retire P-256 des CA</text>
+  <text x="250" y="298" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Cloudflare : 100 % PQC</text>
+
+  <circle cx="470" cy="230" r="8" fill="#f0b429"/>
+  <text x="470" y="205" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2030</text>
+  <text x="470" y="262" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Dépréciation NIST</text>
+  <text x="470" y="280" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Key establishment</text>
+  <text x="470" y="298" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">ANSSI : systèmes sensibles</text>
+
+  <circle cx="640" cy="230" r="7" fill="#6ef2bd"/>
+  <text x="640" y="205" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2031</text>
+  <text x="640" y="262" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Signatures fédérales</text>
+  <text x="640" y="280" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">post-quantiques</text>
+
+  <circle cx="800" cy="230" r="7" fill="#6ef2bd"/>
+  <text x="800" y="205" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2035</text>
+  <text x="800" y="262" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Interdiction NIST</text>
+  <text x="800" y="280" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">des algorithmes</text>
+  <text x="800" y="298" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">vulnérables au quantique</text>
+
+  <text x="60" y="390" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="12">Sources : NIST IR 8547, Executive Order 14412, ANSSI, Google, Cloudflare.</text>
+</svg>

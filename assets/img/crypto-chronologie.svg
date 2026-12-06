@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="Chronologie des annonces, du 30 novembre au 5 décembre 2026">
+  <rect width="900" height="420" fill="#08090b"/>
+  <text x="40" y="42" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Cinq jours, quatre annonces</text>
+  <text x="40" y="68" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Les faits publics qui ont conduit à l'alerte du 2 décembre 2026.</text>
+
+  <line x1="60" y1="220" x2="840" y2="220" stroke="#1d2127" stroke-width="3"/>
+
+  <circle cx="110" cy="220" r="7" fill="#6ef2bd"/>
+  <text x="110" y="195" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">30 nov.</text>
+  <text x="110" y="252" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Anthropic publie</text>
+  <text x="110" y="270" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">quatre papiers</text>
+  <text x="110" y="288" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">sur les lattices</text>
+
+  <circle cx="280" cy="220" r="7" fill="#6ef2bd"/>
+  <text x="280" y="195" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2 déc.</text>
+  <text x="280" y="252" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">NSA, ONCD et CISA</text>
+  <text x="280" y="270" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">publient leurs</text>
+  <text x="280" y="288" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">déclarations</text>
+
+  <circle cx="450" cy="220" r="7" fill="#6ef2bd"/>
+  <text x="450" y="195" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">3 déc.</text>
+  <text x="450" y="252" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">NIST, Mozilla</text>
+  <text x="450" y="270" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">et Cloudflare</text>
+  <text x="450" y="288" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">accélèrent</text>
+
+  <circle cx="620" cy="220" r="7" fill="#6ef2bd"/>
+  <text x="620" y="195" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">4 déc.</text>
+  <text x="620" y="252" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">ANSSI publie</text>
+  <text x="620" y="270" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">son avis</text>
+  <text x="620" y="288" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Chrome retire P-256 CA</text>
+
+  <circle cx="790" cy="220" r="7" fill="#6ef2bd"/>
+  <text x="790" y="195" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">5 déc.</text>
+  <text x="790" y="252" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">OpenAI et Anthropic</text>
+  <text x="790" y="270" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">confirment être</text>
+  <text x="790" y="288" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">être à l'origine</text>
+
+  <text x="60" y="370" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="12">Sources : déclarations des agences et des entreprises, 30 novembre - 5 décembre 2026.</text>
+</svg>

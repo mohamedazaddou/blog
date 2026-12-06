@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-label="Deux dossiers distincts : les papiers publics sur les lattices et les faiblesses non divulguées">
+  <rect width="900" height="500" fill="#08090b"/>
+  <text x="40" y="42" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="20" font-weight="600">Deux dossiers, un même mois</text>
+  <text x="40" y="68" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Les papiers sur les lattices et les faiblesses non divulguées ne portent pas sur les mêmes systèmes.</text>
+
+  <rect x="40" y="100" width="380" height="330" rx="8" fill="#0d1014" stroke="#1d2127"/>
+  <text x="60" y="132" fill="#6ef2bd" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600">DOSSIER PUBLIC</text>
+  <text x="60" y="158" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="600">Les lattices</text>
+
+  <text x="60" y="196" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Quatre articles et une formalisation</text>
+  <text x="60" y="214" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Lean 4, publiés le 30 novembre.</text>
+  <text x="60" y="246" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Problèmes Module-LWE et Module-SIS,</text>
+  <text x="60" y="264" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">utilisés par ML-KEM et ML-DSA.</text>
+  <text x="60" y="296" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Attaque quantique théorique,</text>
+  <text x="60" y="314" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">qualifiée de « galactique ».</text>
+  <text x="60" y="346" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Plus de 2^1000 opérations</text>
+  <text x="60" y="364" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">quantiques pour les plus petits</text>
+  <text x="60" y="382" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">paramètres, selon le CIRG.</text>
+
+  <rect x="480" y="100" width="380" height="330" rx="8" fill="#0d1014" stroke="#1d2127"/>
+  <text x="500" y="132" fill="#f0b429" font-family="Inter, DejaVu Sans, sans-serif" font-size="14" font-weight="600">DOSSIER NON DIVULGUÉ</text>
+  <text x="500" y="158" fill="#e7eaee" font-family="Inter, DejaVu Sans, sans-serif" font-size="16" font-weight="600">Les faiblesses</text>
+
+  <text x="500" y="196" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Trouvées séparément par des</text>
+  <text x="500" y="214" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">chercheurs d'OpenAI et d'Anthropic.</text>
+  <text x="500" y="246" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Faiblesses dans les mathématiques</text>
+  <text x="500" y="264" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">sous-jacentes, préexistantes.</text>
+  <text x="500" y="296" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Algorithmes concernés non nommés,</text>
+  <text x="500" y="314" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">méthodes non publiées.</text>
+  <text x="500" y="346" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Signalées au gouvernement américain.</text>
+  <text x="500" y="364" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">Migration interne avancée au</text>
+  <text x="500" y="382" fill="#c9d1d9" font-family="Inter, DejaVu Sans, sans-serif" font-size="13">premier semestre 2027.</text>
+
+  <line x1="450" y1="120" x2="450" y2="410" stroke="#1d2127" stroke-dasharray="5 5"/>
+  <text x="450" y="470" fill="#8b949e" font-family="Inter, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle">Les deux entreprises indiquent que ces faiblesses sont sans lien avec les papiers sur les lattices.</text>
+</svg>
