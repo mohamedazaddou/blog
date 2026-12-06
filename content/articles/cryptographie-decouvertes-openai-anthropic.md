@@ -38,7 +38,7 @@ Le 30 novembre, Anthropic a publié quatre articles sur les réseaux euclidiens,
 
 Les auteurs qualifient les algorithmes de « galactiques » : les bornes sont asymptotiques et ils ne sont pas pratiques pour les paramètres déployés.[4] Le CIRG a estimé que, même avec 2^1000 opérations quantiques, l'attaque resterait plus coûteuse que les meilleures attaques connues contre les plus petits paramètres. Il a recommandé de poursuivre la transition.[5]
 
-Le NIST a réagi le 3 décembre : elle a dit rester « confiante dans la sécurité de ses standards post-quantiques » et prévoit un calendrier de dépréciation plus agressif.[6]
+Le NIST a réagi le 3 décembre : l'agence a dit rester « confiante dans la sécurité de ses standards post-quantiques » et prévoit un calendrier de dépréciation plus agressif.[6]
 
 ## Un second dossier, non détaillé
 
@@ -59,7 +59,7 @@ Mozilla a déclaré que la nature des découvertes ne lui avait pas été commun
 
 Filippo Valsorda, ingénieur en cryptographie, a interprété l'avis de la NSA comme une invitation à quitter les courbes elliptiques de 256 bits. Il cite la recommandation de recenser les algorithmes autres que P-384 ou P-521 pour ECDH et ECDSA, ainsi que EdDSA, et de retenir RSA 3072 bits ou P-384 pour les racines de confiance.[10][9]
 
-Google a annoncé que Chrome cesserait de faire confiance aux clés de CA en ECDSA P-256 à partir du 15 mars 2027. La mesure concerne les chaînes de certificats, pas la clé du site. Mozilla préférera P-384 à X25519 et P-256 quand l'hybride post-quantique n'est pas disponible.[11][8]
+Google a annoncé que Chrome cesserait de faire confiance aux clés de CA en ECDSA P-256 à partir du 15 mars 2027. La mesure concerne les chaînes, pas la clé du site. Mozilla préférera P-384 à X25519 et P-256 quand l'hybride post-quantique n'est pas disponible.[11][8]
 
 Aucune de ces annonces n'établit publiquement une attaque pratique contre P-256 ou une autre courbe.[11][7] La rumeur selon laquelle RSA-2048 aurait été cassé n'a pas été confirmée.[7]
 
@@ -84,6 +84,6 @@ L'Executive Order 14412, signé le 22 juin 2026, fixe l'établissement de clés 
 
 ## Ce qui reste inconnu
 
-Les entreprises n'ont pas précisé les algorithmes affectés, si une exploitation nécessiterait un ordinateur quantique, ni le coût d'une attaque. Elles n'ont pas publié leurs méthodes ni le calendrier de leurs découvertes. Les agences n'ont pas nommé les algorithmes.[1][2][3]
+Les entreprises n'ont pas précisé les algorithmes affectés, si une exploitation nécessiterait un ordinateur quantique, ni le coût d'une attaque. Elles n'ont pas publié leurs méthodes ni le calendrier de leurs découvertes. Les agences n'ont pas nommé d'algorithme.[1][2][3]
 
 À ce jour, aucune publication n'a établi d'attaque pratique contre les systèmes déployés sur Internet.[11][7]
